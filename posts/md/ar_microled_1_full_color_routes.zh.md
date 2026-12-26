@@ -10,7 +10,7 @@
 
 这套方案最核心的两个痛点是：**对准精度（Alignment）** 和 **体积形态（Form Factor）**。
 
-![JBD Hummingbird X-Cube 光机结构与 4 µm 错位导致的彩边示意](../images/jbd_hummingbird_xcube.jpg)
+![JBD 蜂鸟 X-Cube 光机结构与 4 µm 错位导致的彩边示意](../images/jbd_hummingbird_xcube_zh.jpg)
 
 以 **JBD 蜂鸟（Hummingbird）** 单色 Micro-LED 平台为例：640 × 480 分辨率，**像素间距（pixel pitch）只有 4 µm**。在这个尺度下，机械装配公差会变得极其苛刻：
 
@@ -56,11 +56,11 @@
 3. **多量子阱（MQW）**：交替堆叠极薄的 **约 2 nm InGaN 量子阱**和 **约 12 nm GaN 势垒层**。当电子和空穴掉进这些狭窄的能量「低谷」时，会发生辐射复合（Radiative Recombination），释放出光子。
 4. **p 型氮化镓层（p-GaN）**：在顶部覆盖约 200 nm 掺镁（Mg）的 **p 型 GaN**，从上方注入空穴。
 
-![蓝光 GaN LED 的 MOCVD 反应腔与外延层堆叠结构示意图](../images/mocvd_blue_gan_workflow.jpg)
+![蓝光 GaN LED 的 MOCVD 反应腔与外延层堆叠结构示意图](../images/mocvd_blue_gan_workflow_zh.jpg)
 
 走到这一步，你得到的只是一整片连续发光的大晶圆——就像一块还没切开的整张蛋糕。为了把它变成拥有几十万个独立可控像素的显示屏，传统工艺采用**自上而下的干法刻蚀（ICP-RIE 等离子体刻蚀）**，在晶圆上刻出沟槽，把像素切割成一个个独立的台面（Mesa）。
 
-![自上而下干法刻蚀（ICP-RIE）与微米级侧壁缺陷 10 倍恶化示意图](../images/top_down_dry_etching_sidewall.jpg)
+![自上而下干法刻蚀（ICP-RIE）与微米级侧壁缺陷 10 倍恶化示意图](../images/top_down_dry_etching_sidewall_zh.jpg)
 
 残酷的物理规律就在这里降临了。高能等离子体离子在轰击并切割材料的过程中，会在每个像素暴露出来的边缘留下一层密集的晶格损伤，也就是**侧壁缺陷（Sidewall Defects）**。当注入的电子和空穴扩散到这些受损侧壁附近时，它们不会发光，而是把电能白白转化成热量。
 
