@@ -35,6 +35,11 @@
       <div class="post-meta">
         <span class="post-date">July 29 2021</span>
         <span class="post-tag">Note</span>
+        <button class="lang-toggle" id="langToggle" type="button" aria-label="Switch language">
+          <span class="lang-opt" data-lang="en">EN</span>
+          <span class="lang-sep">/</span>
+          <span class="lang-opt" data-lang="zh">中文</span>
+        </button>
       </div>
       <h1 class="post-heading">康波周期<br><em>Kondratiev Wave</em></h1>
     </div>
@@ -55,19 +60,17 @@
   <script src="https://cdn.jsdelivr.net/npm/marked@12/marked.min.js"></script>
   <script src="../js/main.js"></script>
   <script>
-    // Load the markdown file and render it into #mdBody
-    fetch('./md/kondratiev_wave.md')
-      .then(r => {
-        if (!r.ok) throw new Error('Could not load markdown');
-        return r.text();
-      })
-      .then(text => {
-        document.getElementById('mdBody').innerHTML = marked.parse(text);
-      })
-      .catch(() => {
-        document.getElementById('mdBody').innerHTML =
-          '<p style="color:var(--muted);font-style:italic">Content could not be loaded.</p>';
-      });
+    initBilingualPost({
+      defaultLang: 'zh',
+      files: {
+        zh: './md/kondratiev_wave.md',
+        en: './md/kondratiev_wave.en.md'
+      },
+      headings: {
+        zh: '康波周期<br><em>Kondratiev Wave</em>',
+        en: 'Kondratiev Wave<br><em>康波周期</em>'
+      }
+    });
   </script>
 </body>
 </html>

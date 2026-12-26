@@ -174,3 +174,74 @@ document.addEventListener('DOMContentLoaded', () => {
     if (Math.abs(dx) > 50) show(dx < 0 ? current + 1 : current - 1);
   });
 });
+
+/* ─── Bilingual post loader & EN / 中文 toggle ───────────────────────── */
+window.initBilingualPost = function initBilingualPost({ defaultLang = 'en', files = {}, headings = null }) {
+  const mdBody = document.getElementById('mdBody');
+  const toggleBtn = document.getElementById('langToggle');
+  const headingEl = document.querySelector('.post-heading');
+  if (!mdBody) return;
+
+  let currentLang = defaultLang;
+  const cache = {};
+
+  function updateToggleUI(lang) {
+    document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
+    if (!toggleBtn) return;
+    toggleBtn.querySelectorAll('.lang-opt').forEach(opt => {
+      opt.classList.toggle('active', opt.dataset.lang === lang);
+    });
+    toggleBtn.setAttribute(
+      'aria-label',
+      lang === 'en' ? 'Switch to Chinese translation' : 'Switch to English translation'
+    );
+  }
+
+  function loadMarkdown(lang, animate = false) {
+    const url = files[lang];
+    if (!url) return;
+
+    const render = text => {
+      if (headings && headings[lang] && headingEl) {
+        headingEl.innerHTML = headings[lang];
+      }
+      mdBody.innerHTML = marked.parse(text);
+      updateToggleUI(lang);
+      if (animate) {
+        requestAnimationFrame(() => mdBody.classList.remove('lang-switching'));
+      }
+    };
+
+    if (animate) mdBody.classList.add('lang-switching');
+
+    if (cache[lang]) {
+      setTimeout(() => render(cache[lang]), animate ? 120 : 0);
+      return;
+    }
+
+    fetch(url)
+      .then(r => {
+        if (!r.ok) throw new Error('Could not load markdown');
+        return r.text();
+      })
+      .then(text => {
+        cache[lang] = text;
+        render(text);
+      })
+      .catch(() => {
+        mdBody.classList.remove('lang-switching');
+        mdBody.innerHTML =
+          '<p style="color:var(--muted);font-style:italic">Content could not be loaded.</p>';
+      });
+  }
+
+  updateToggleUI(currentLang);
+  loadMarkdown(currentLang, false);
+
+  if (toggleBtn) {
+    toggleBtn.addEventListener('click', () => {
+      currentLang = currentLang === 'en' ? 'zh' : 'en';
+      loadMarkdown(currentLang, true);
+    });
+  }
+};
