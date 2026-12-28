@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>AR Glasses MicroLED Display (2) — Boundless</title>
+  <title>AR Glasses MicroLED Display II — Boundless</title>
   <link rel="icon" type="image/svg+xml" href="../images/logo_only_compressed.png" />
   <link rel="stylesheet" href="../css/style.css" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -33,10 +33,15 @@
     <div class="post-header fade-in" style="--delay:0.05s">
       <a href="../words.html" class="back-link">← All Writing</a>
       <div class="post-meta">
-        <span class="post-date">Dec 25 2026</span>
+        <span class="post-date">Dec 28 2026</span>
         <span class="post-tag">Micro-LED</span>
+        <button class="lang-toggle" id="langToggle" type="button" aria-label="Switch language">
+          <span class="lang-opt" data-lang="en">EN</span>
+          <span class="lang-sep">/</span>
+          <span class="lang-opt" data-lang="zh">中文</span>
+        </button>
       </div>
-      <h1 class="post-heading">AR Glasses MicroLED Display (2)<br><em>Selective Area Epitaxy &amp; The Physics of Growing RGB</em></h1>
+      <h1 class="post-heading">AR Glasses MicroLED Display II<br><em>Selective Area Epitaxy &amp; The Physics of Growing RGB</em></h1>
     </div>
 
     <!-- Markdown renders here -->
@@ -55,18 +60,17 @@
   <script src="https://cdn.jsdelivr.net/npm/marked@12/marked.min.js"></script>
   <script src="../js/main.js"></script>
   <script>
-    fetch('./md/ar_microled_2_selective_area_epitaxy.md')
-      .then(r => {
-        if (!r.ok) throw new Error('Could not load markdown');
-        return r.text();
-      })
-      .then(text => {
-        document.getElementById('mdBody').innerHTML = marked.parse(text);
-      })
-      .catch(() => {
-        document.getElementById('mdBody').innerHTML =
-          '<p style="color:var(--muted);font-style:italic">Content could not be loaded.</p>';
-      });
+    initBilingualPost({
+      defaultLang: 'en',
+      files: {
+        en: './md/ar_microled_2_selective_area_epitaxy.md',
+        zh: './md/ar_microled_2_selective_area_epitaxy.zh.md'
+      },
+      headings: {
+        en: 'AR Glasses MicroLED Display II<br><em>Selective Area Epitaxy &amp; The Physics of Growing RGB</em>',
+        zh: 'AR Glasses MicroLED Display II<br><em>选区外延与单片 RGB 生长物理</em>'
+      }
+    });
   </script>
 </body>
 </html>

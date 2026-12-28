@@ -95,4 +95,4 @@ Not only do the resulting pixels form **atomically smooth, natural crystal facet
 
 ---
 
-*Next up in this series: AR Glasses MicroLED Display II — Selective Area Epitaxy & The Physics of Growing RGB (Coming soon).*
+*Next up in this series:* **[AR Glasses MicroLED Display II — Selective Area Epitaxy & The Physics of Growing RGB](./ar_microled_2_selective_area_epitaxy.html)**
