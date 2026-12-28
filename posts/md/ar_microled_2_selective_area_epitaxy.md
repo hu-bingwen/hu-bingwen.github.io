@@ -10,6 +10,9 @@ That solves sidewall damage. Now comes the million-dollar question: **how do you
 
 In the InGaN material system, incorporating more Indium shifts emission continuously from **Blue → Green → Red**. The most direct way to put all three colors on one wafer is **Multi-Step Selective Area Growth (分次选区生长)** — for instance, Samsung Electronics' approach ([US 2026/0150460 A1](https://patents.google.com/patent/US20260150460A1/en)), which opens blue windows, grows and caps blue, then repeats separate lithography and regrowth cycles for green and red. While each color gets its own process window, three sequential regrowth cycles multiply cost and expose earlier-grown LEDs to harsh high-temperature thermal budgets.
 
+![3D cutaway illustration of Samsung Multi-Step Selective Area Growth (US 2026/0150460 A1)](../images/samsung_multistep_sag_3d.jpg)
+*3D schematic adapted from Samsung Electronics' multi-step SAG patent ([US 2026/0150460 A1](https://patents.google.com/patent/US20260150460A1/en)): three sequential mask-open, cap, and regrowth cycles allow independent color optimization at the cost of extra lithography steps and repeated thermal stress.*
+
 The real breakthrough comes when you eliminate multi-pass regrowth altogether — which brings us to **Raxium**.
 
 ---
@@ -26,8 +29,8 @@ Under tailored MOCVD growth conditions, GaN grows rapidly on the flat top **c-fa
 
 Crucially, **narrower mask openings pinch off sooner than wider ones**:
 
-![Raxium WO 2021/163231 A1 FIG. 4 — LED color selection by selective area growth opening width](../images/raxium_patent_fig4.png)
-*FIG. 4 from Raxium's [WO 2021/163231 A1](https://patents.google.com/patent/WO2021163231A1/en) / [US 2022/0352253 A1](https://patents.google.com/patent/US20220352253A1/en): three apertures (`431`, `432`, `433`) of increasing width in SAG mask `430` self-terminate at different stages of a single epitaxial run to yield Blue (`401`), Green (`402`), and Red (`403`) emitters.*
+![3D cutaway render of Raxium WO 2021/163231 A1 FIG. 4 — LED color selection by selective area growth opening width](../images/raxium_fig4_aperture_3d.jpg)
+*3D cutaway based on FIG. 4 of Raxium's [WO 2021/163231 A1](https://patents.google.com/patent/WO2021163231A1/en) / [US 2022/0352253 A1](https://patents.google.com/patent/US20220352253A1/en): three apertures (`431`, `432`, `433`) of increasing width in SAG mask `430` self-terminate at different stages of a single epitaxial run to yield Blue (`401`), Green (`402`), and Red (`403`) emitters.*
 
 Walk through the single-pass sequence shown in **FIG. 4** above:
 
@@ -52,8 +55,8 @@ Even with buried wells suppressed, **FIG. 4** leaves an obvious packaging headac
 
 Raxium's **FIG. 6** solves *both* the height mismatch and the sidewall-crosstalk problem in a single geometric move — **etching recessed starting trenches of staggered depths (`611 < 612 < 613`) into substrate `605` before growth begins (不同起点，顶面齐平)**:
 
-![Raxium WO 2021/163231 A1 FIG. 6 — LED color selection by recessed SAG opening depth for coplanar top height](../images/raxium_patent_fig6.png)
-*FIG. 6 from Raxium's [WO 2021/163231 A1](https://patents.google.com/patent/WO2021163231A1/en): starting Red (`603`) in the deepest trench (`613`), Green (`602`) in a medium trench (`612`), and Blue (`601`) in the shallowest trench (`611`) brings all three emitters to uniform top height while burying inactive lower QWs safely beneath the SAG mask `630`.*
+![3D cutaway render of Raxium WO 2021/163231 A1 FIG. 6 — LED color selection by recessed SAG opening depth for coplanar top height](../images/raxium_fig6_trenches_3d.jpg)
+*3D cutaway based on FIG. 6 of Raxium's [WO 2021/163231 A1](https://patents.google.com/patent/WO2021163231A1/en): starting Red (`603`) in the deepest trench (`613`), Green (`602`) in a medium trench (`612`), and Blue (`601`) in the shallowest trench (`611`) brings all three emitters to uniform top height while burying inactive lower QWs safely beneath the SAG mask `630`.*
 
 This recessed architecture delivers two huge engineering wins at once:
 
@@ -62,8 +65,8 @@ This recessed architecture delivers two huge engineering wins at once:
 
 Finally, **FIG. 11** illustrates how this uniform-height growth (`1100A`) moves seamlessly into device fabrication: depositing individual p-type ohmic contacts `673(1)–(3)` (`1100B`), followed by mesa/trench isolation into substrate `1105` (`1100C`) to yield electrically independent, coplanar RGB subpixels ready for backplane integration:
 
-![Raxium WO 2021/163231 A1 FIG. 11 — Single continuous SAG with uniform height from growth to isolation](../images/raxium_patent_fig11.png)
-*FIG. 11 from Raxium's [WO 2021/163231 A1](https://patents.google.com/patent/WO2021163231A1/en): (`1100A`) as-grown coplanar RGB emitters, (`1100B`) p-contact metallization, and (`1100C`) electrical isolation etching.*
+![3D cutaway render of Raxium WO 2021/163231 A1 FIG. 11 — Single continuous SAG with uniform height from growth to isolation](../images/raxium_fig11_process_3d.jpg)
+*3D process flow based on FIG. 11 of Raxium's [WO 2021/163231 A1](https://patents.google.com/patent/WO2021163231A1/en): (`1100A`) as-grown coplanar RGB emitters, (`1100B`) p-contact metallization, and (`1100C`) electrical isolation etching.*
 
 ---
 
