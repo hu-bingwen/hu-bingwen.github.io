@@ -81,4 +81,4 @@
 
 ---
 
-*本系列下一篇：*[**AR Glasses MicroLED Display II — 选区外延与单片 RGB 生长物理**](./ar_microled_2_selective_area_epitaxy.html)
+*本系列下一篇：AR Glasses MicroLED Display II — 选区外延与单片 RGB 生长物理（即将发布）。*

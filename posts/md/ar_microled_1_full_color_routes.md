@@ -91,8 +91,10 @@ A 10× shrink in side length causes a **10× explosion in the sidewall-to-area r
 
 Instead of **top-down etching**, what if we define the pixel positions *before* crystal growth using a patterned mask, and grow each micron-scale LED **bottom-up** directly inside its own window?
 
-Not only do the resulting pixels form **atomically smooth, natural crystal facets** free of plasma-etch damage, but controlling the geometry of those windows lets a single MOCVD run grow **red, green, and blue emitters side by side on one wafer**.
+Introducing **Selective Area Epitaxy (SAE / 选区外延)**, which is a bottom-up crystal growth strategy.
+
+The pixels will not only form **atomically smooth, natural crystal facets** free of plasma-etch damage, but also control the geometry of those windows lets a single MOCVD run grow **red, green, and blue emitters side by side on one wafer**. 
 
 ---
 
-*Next up in this series:* **[AR Glasses MicroLED Display II — Selective Area Epitaxy & The Physics of Growing RGB](./ar_microled_2_selective_area_epitaxy.html)**
+*Next up in this series: AR Glasses MicroLED Display II — Selective Area Epitaxy & The Physics of Growing RGB (Coming soon).*
