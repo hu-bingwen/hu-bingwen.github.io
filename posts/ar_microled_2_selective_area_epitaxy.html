@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AR Glasses MicroLED Display II — Boundless</title>
+  <link rel="icon" type="image/svg+xml" href="../images/logo_only_compressed.png" />
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Mada:wght@300;400&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <button class="theme-toggle" id="themeToggle" aria-label="Toggle light/dark mode">
+    <span class="theme-icon">☽</span>
+  </button>
+
+  <nav class="nav">
+    <a href="../index.html" class="nav-logo">
+      <img src="../images/logo_compressed.png" alt="Boundless logo" class="nav-logo-img"
+           onerror="this.style.display='none'; this.nextElementSibling.style.display='block'" />
+      <span class="nav-logo-text" style="display:none">Boundless</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="../index.html">Work</a></li>
+      <li><a href="../words.html" class="active">Words</a></li>
+      <li><a href="../about.html">About</a></li>
+    </ul>
+  </nav>
+
+  <main class="post-section">
+
+    <div class="post-header fade-in" style="--delay:0.05s">
+      <a href="../words.html" class="back-link">← All Writing</a>
+      <div class="post-meta">
+        <span class="post-date">Dec 28 2026</span>
+        <span class="post-tag">Micro-LED</span>
+        <button class="lang-toggle" id="langToggle" type="button" aria-label="Switch language">
+          <span class="lang-opt" data-lang="en">EN</span>
+          <span class="lang-sep">/</span>
+          <span class="lang-opt" data-lang="zh">中文</span>
+        </button>
+      </div>
+      <h1 class="post-heading">AR Glasses MicroLED Display II<br><em>Selective Area Epitaxy &amp; The Physics of Growing RGB</em></h1>
+    </div>
+
+    <!-- Markdown renders here -->
+    <div class="post-body fade-in md-body" id="mdBody" style="--delay:0.15s">
+      <div class="md-loading">Loading…</div>
+    </div>
+
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="yr"></span> Bingwen Hu</p>
+    <p><a href="mailto:hubingwen2019@email.com">hubingwen2019@email.com</a></p>
+  </footer>
+
+  <!-- marked.js: lightweight markdown parser, no build step needed -->
+  <script src="https://cdn.jsdelivr.net/npm/marked@12/marked.min.js"></script>
+  <script src="../js/main.js"></script>
+  <script>
+    initBilingualPost({
+      defaultLang: 'en',
+      files: {
+        en: './md/ar_microled_2_selective_area_epitaxy.md',
+        zh: './md/ar_microled_2_selective_area_epitaxy.zh.md'
+      },
+      headings: {
+        en: 'AR Glasses MicroLED Display II<br><em>Selective Area Epitaxy &amp; The Physics of Growing RGB</em>',
+        zh: 'AR Glasses MicroLED Display II<br><em>选区外延与单片 RGB 生长物理</em>'
+      }
+    });
+  </script>
+</body>
+</html>
