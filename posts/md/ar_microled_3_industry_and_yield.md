@@ -1,4 +1,4 @@
-After walking through the optical compromises of three-panel prisms ([Part 1](./ar_microled_1_full_color_routes.html)) and the elegant crystal-growth physics of Selective Area Epitaxy ([Part 2](./ar_microled_2_selective_area_epitaxy.html)), it is easy to get swept up in the beauty of the semiconductor physics.
+After walking through the optical compromises of three-panel prisms ([Part 1](./ar_microled_1_full_color_routes.html)) and the elegant crystal-growth physics of Selective Area Growth ([Part 2](./ar_microled_2_selective_area_epitaxy.html)), it is easy to get swept up in the beauty of the semiconductor physics.
 
 Growing red, green, and blue emitters side by side in a single epitaxy run *looks* like checkmate for AR displays.
 
@@ -6,12 +6,12 @@ Yet in hardware engineering, there is an unforgiving canyon between **"we lit up
 
 ---
 
-## The 2025–2026 Industry Map: Who Is Betting on Monolithic SAE?
+## The 2025–2026 Industry Map: Who Is Betting on Monolithic SAG?
 
-Selective Area Epitaxy is no longer confined to university cleanrooms. Several heavyweight tech giants and specialized epiwafer/microdisplay players have publicly planted their flags along this route:
+Selective Area Growth is no longer confined to university cleanrooms. Several heavyweight tech giants and specialized epiwafer/microdisplay players have publicly planted their flags along this route:
 
 ### 1. Google × Raxium × Magic Leap
-Back in **May 2022**, Google quietly acquired **Raxium** — the startup behind the single-run pyramid-pinch-off SAE patent (`WO 2021163231 A1`) we dissected in Part 2 — specifically for its monolithic Micro-LED technology. Fast-forward to **October 2025**: Google and **Magic Leap** jointly showcased a next-generation AR glasses prototype built around a Raxium Micro-LED light engine. True to deep-tech hardware form, neither company disclosed the exact epitaxy recipe powering the prototype, keeping the industry guessing how closely their production stack tracks the original 2021 patent.
+Back in **May 2022**, Google quietly acquired **Raxium** — the startup behind the single-run pyramid-pinch-off SAG patent (`WO 2021163231 A1`) we dissected in Part 2 — specifically for its monolithic Micro-LED technology. Fast-forward to **October 2025**: Google and **Magic Leap** jointly showcased a next-generation AR glasses prototype built around a Raxium Micro-LED light engine. True to deep-tech hardware form, neither company disclosed the exact epitaxy recipe powering the prototype, keeping the industry guessing how closely their production stack tracks the original 2021 patent.
 
 ### 2. Aledia (France) — Native RGB on Silicon Nanowires
 In **April 2026**, French Micro-LED pioneer **Aledia** unveiled a striking milestone: a **silicon-based nanowire epiwafer (硅基外延晶圆)** delivering **native red, green, and blue emission in a single growth run** — without quantum dots.
@@ -20,9 +20,9 @@ In **April 2026**, French Micro-LED pioneer **Aledia** unveiled a striking miles
 - Growing directly on **large-diameter silicon substrates** instead of sapphire is strategically huge: it opens the door to standard 200 mm / 300 mm CMOS foundry tooling and dramatically lower wafer cost per die.
 
 ### 3. Domestic Ecosystem: Guangyu Yuanxin & Enkris Semiconductor
-China's Micro-LED supply chain is also actively probing the SAE path:
+China's Micro-LED supply chain is also actively probing the SAG path:
 - **Hangzhou Guangyu Yuanxin (杭州光宇元芯)**: Pursuing the selective-area / nanowire monolithic route; reports in **December 2026** noted verification of a blue device matrix — an essential building block on the march toward full-color arrays.
-- **Enkris Semiconductor (苏州晶湛半导体)**: In **November 2026**, this leading GaN epiwafer supplier announced an **InGaN red Micro-LED array grown via Selective Area Epitaxy**, signaling that upstream epiwafer foundries are now investing seriously in monolithic red GaN growth.
+- **Enkris Semiconductor (苏州晶湛半导体)**: In **November 2026**, this leading GaN epiwafer supplier announced an **InGaN red Micro-LED array grown via Selective Area Growth**, signaling that upstream epiwafer foundries are now investing seriously in monolithic red GaN growth.
 
 ---
 
@@ -36,9 +36,9 @@ When comparing microdisplay density, always check *what* is being measured:
 - **Saphlux's T3 (320 × 240)** also quotes **4 µm** — but that is the **subpixel pitch (子像素间距)**. Since a single full-color pixel needs multiple subpixels grouped laterally, the effective full-color pitch is twice as wide (4× the area). Same "4 µm" headline number, totally different spatial resolution.
 
 ### Trap 2: Don't Conflate Cross-Material Uniformity Metrics
-Around Enkris Semiconductor's **November 2026** updates, a stunning wavelength uniformity metric circulated: **wavelength standard deviation σ < 0.2 nm**. That is razor-sharp uniformity — *except* that specific `σ < 0.2 nm` figure was measured on **AlGaInP red epiwafers grown on 6-inch GaAs substrates**, **not** on the SAE InGaN red array!
+Around Enkris Semiconductor's **November 2026** updates, a stunning wavelength uniformity metric circulated: **wavelength standard deviation σ < 0.2 nm**. That is razor-sharp uniformity — *except* that specific `σ < 0.2 nm` figure was measured on **AlGaInP red epiwafers grown on 6-inch GaAs substrates**, **not** on the SAG InGaN red array!
 
-Mixing those two numbers together is a classic apples-to-oranges trap. AlGaInP on GaAs is a mature, lattice-matched red material system (though it suffers badly from size-effect efficiency drop below 5 µm). By contrast, growing **high-Indium InGaN red** via SAE faces a stubborn thermodynamic headache: **Indium clustering / phase separation (铟聚集)**. Because Indium nitride and Gallium nitride don't like mixing evenly at high Indium fractions, localized Indium-rich pockets form inside the quantum wells. Wherever Indium distribution fluctuates, emission wavelength fluctuates too — broadening the spectrum and introducing pixel-to-pixel chromaticity drift across the wafer.
+Mixing those two numbers together is a classic apples-to-oranges trap. AlGaInP on GaAs is a mature, lattice-matched red material system (though it suffers badly from size-effect efficiency drop below 5 µm). By contrast, growing **high-Indium InGaN red** via SAG faces a stubborn thermodynamic headache: **Indium clustering / phase separation (铟聚集)**. Because Indium nitride and Gallium nitride don't like mixing evenly at high Indium fractions, localized Indium-rich pockets form inside the quantum wells. Wherever Indium distribution fluctuates, emission wavelength fluctuates too — broadening the spectrum and introducing pixel-to-pixel chromaticity drift across the wafer.
 
 ---
 
@@ -68,8 +68,8 @@ And finally, there is the **outdoor test (户外试戴终极考验)** that separ
 Looking back across all three parts, the journey of AR full-color Micro-LED is a textbook example of how deep-tech hardware evolves:
 
 - **Part 1** showed why the optical workaround (三片合光) forces impossible 4 µm mechanical tolerances, and why top-down etching collapses under the 10× sidewall-to-area penalty at micron scale.
-- **Part 2** showed how Selective Area Epitaxy flips the game bottom-up — using crystal facet kinetics, staggered trenches, and nanoscale adatom physics to coax native R, G, and B from a single wafer.
-- **Part 3** showed that while Google/Raxium, Aledia, Enkris, and others have pushed monolithic SAE from papers into real wafers and prototypes, the decisive battleground is now **high-In red efficiency, wafer-level chromaticity uniformity, and good-die yield**.
+- **Part 2** showed how Selective Area Growth flips the game bottom-up — using crystal facet kinetics, staggered trenches, and nanoscale adatom physics to coax native R, G, and B from a single wafer.
+- **Part 3** showed that while Google/Raxium, Aledia, Enkris, and others have pushed monolithic SAG from papers into real wafers and prototypes, the decisive battleground is now **high-In red efficiency, wafer-level chromaticity uniformity, and good-die yield**.
 
 Once monolithic full-color Micro-LED clears that yield threshold, AR glasses won't just get thinner and cheaper — the light engine itself will finally disappear into the frame, letting the digital world blend seamlessly into the physical one.
 

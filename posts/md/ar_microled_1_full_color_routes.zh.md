@@ -77,10 +77,10 @@
 
 既然**自上而下刻蚀（Top-Down Etching）**在 2–4 µm 尺度下会毁掉像素，并且整片晶圆只能发同一种颜色的光——那如果我们在晶体生长*之前*，就先用图形化掩膜定好每个像素的位置，然后**自下而上（Bottom-Up）**直接在窗口里把每一颗微米级 LED 长出来呢？
 
-由此引出了 **选区外延（Selective Area Epitaxy，简称 SAE）**
+由此引出了 **选区外延（Selective Area Growth，简称 SAG）**
 
 这样长出的像素不仅拥有**原子级平滑、没有等离子体刻蚀损伤的自然晶面**，而且通过精细控制掩膜窗口的几何尺寸，甚至可以在一次 MOCVD 生长中，在同一片晶圆上并排长出**红、绿、蓝三色发光器件**。
 
 ---
 
-*本系列下一篇：AR Glasses MicroLED Display II — 选区外延与单片 RGB 生长物理（即将发布）。*
+*本系列下一篇：*[**AR Glasses MicroLED Display II — 选区外延与单片 RGB 生长物理**](./ar_microled_2_selective_area_epitaxy.html)
